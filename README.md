@@ -58,8 +58,8 @@ All ops are checked before the file is written. Line endings and a missing final
 ## Development
 
 ```bash
-npm install
-npm run check
+pnpm install
+pnpm run check
 ```
 
 ## Releases
